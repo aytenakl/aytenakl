@@ -96,134 +96,81 @@ I'm interested in opportunities that help me grow as a developer and contribute 
 ## 🚀 Featured Projects
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Computer%20Vision-123B72?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Robotics-Embedded%20Systems-1677FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Software-Real--World%20Projects-2456A6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-123B72?style=for-the-badge" alt="Artificial Intelligence" />
+  <img src="https://img.shields.io/badge/COMPUTER_VISION-1677FF?style=for-the-badge" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/ROBOTICS-2456A6?style=for-the-badge" alt="Robotics" />
+  <img src="https://img.shields.io/badge/SOFTWARE_DEVELOPMENT-123B72?style=for-the-badge" alt="Software Development" />
 </p>
 
 ### 🤖 Hand-Controlled Robotic Arm
 
-A computer vision and robotics system that uses real-time hand tracking to control a physical robotic arm through natural gestures.
+A computer vision and robotics system that tracks hand gestures in real time to control a physical robotic arm.
 
-`Python` `OpenCV` `MediaPipe` `Arduino` `Servo Motors`
+| Technologies | Project |
+|:---|:---|
+| Python · OpenCV · MediaPipe · Arduino · Servo Motors | [View Repository →](https://github.com/aytenakl/HandControlled-Robotic-Arm) |
 
-[Explore Repository →](https://github.com/aytenakl/HandControlled-Robotic-Arm)
+---
 
-### 🚗 HandDrive | Gesture-Controlled Robotic Car
+### 🚗 HandDrive — Gesture-Controlled Robotic Car
 
-A webcam-based gesture recognition system that translates hand movements into commands for an Arduino-powered robotic car.
+A webcam-based system that translates hand gestures into movement commands for an Arduino-powered robotic car.
 
-`Python` `OpenCV` `MediaPipe` `Arduino` `L298N`
+| Technologies | Project |
+|:---|:---|
+| Python · OpenCV · MediaPipe · Arduino · L298N | [View Repository →](https://github.com/aytenakl/HandDrive) |
 
-[Explore Repository →](https://github.com/aytenakl/HandDrive)
+---
 
 ### 🦾 Automated Pick-and-Place Robotic Arm
 
 An embedded robotics project designed to automate object movement using stepper motors and a servo-controlled gripper.
 
-`C++` `Arduino` `TMC2209` `A4988` `Motor Control`
+| Technologies | Project |
+|:---|:---|
+| C++ · Arduino · TMC2209 · A4988 · Motor Control | [View Repository →](https://github.com/aytenakl/Automated-Pick-and-Place-Robotic-Arm) |
 
-[Explore Repository →](https://github.com/aytenakl/Automated-Pick-and-Place-Robotic-Arm)
+---
 
-### 👁️ Real-Time Object Detection | YOLOv8
+### 👁️ Real-Time Object Detection — YOLOv8
 
-A computer vision project exploring object detection using YOLOv8 for visual recognition and image analysis.
+A computer vision project exploring real-time object detection and visual recognition using YOLOv8.
 
-`Python` `OpenCV` `YOLOv8` `Deep Learning`
+| Technologies | Project |
+|:---|:---|
+| Python · OpenCV · YOLOv8 · Deep Learning | [View Repository →](https://github.com/aytenakl/Real-Time-Object-Detection-using-YOLOv8) |
 
-[Explore Repository →](https://github.com/aytenakl/Real-Time-Object-Detection-using-YOLOv8)
+---
 
-### 🎥 Stereo Visual SLAM | KITTI Data Loader
+### 🎥 Stereo Visual SLAM — KITTI Data Loader
 
-An academic computer vision project focused on loading stereo image sequences and camera calibration data from the KITTI dataset. My contribution focused on the data-loading component.
+An academic computer vision project involving stereo image sequences and camera calibration data from the KITTI dataset. My contribution focused on the data-loading component.
 
-`Python` `Computer Vision` `Stereo Vision` `SLAM` `KITTI`
+| Technologies | Project |
+|:---|:---|
+| Python · Stereo Vision · SLAM · KITTI | [Explore My Repositories →](https://github.com/aytenakl?tab=repositories) |
 
-[Explore GitHub Repositories →](https://github.com/aytenakl?tab=repositories)
+---
 
-## 💼 Client Projects | Due Two
+## 💼 Client Projects — Due Two
 
-Turning business requirements into practical digital experiences. Through Due Two, I have worked with 7 clients on real-world digital solutions.
+<p align="center">
+  <img src="https://img.shields.io/badge/7-CLIENTS_SERVED-123B72?style=for-the-badge" alt="Seven clients served" />
+  <img src="https://img.shields.io/badge/REAL--WORLD-WEB_PROJECTS-1677FF?style=for-the-badge" alt="Real-world web projects" />
+</p>
+
+As Co-Founder & CEO of Due Two, I work on client communication, project planning, business decisions, and hands-on website development.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🩺 Dr. Omar Clinic</h3>
-      A bilingual medical website with clinic information, location links, and WhatsApp booking.
+      A bilingual medical website presenting clinic information, locations, and WhatsApp booking options.
       <br/><br/>
-      <a href="https://aytenakl.github.io/dr-omar-clinic-website1/">View Live Website →</a>
+      <a href="https://aytenakl.github.io/dr-omar-clinic-website1/">
+        <img src="https://img.shields.io/badge/VIEW-LIVE_WEBSITE-123B72?style=for-the-badge" alt="View Dr Omar Clinic website" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>✂️ Zahra Atelier</h3>
-      A branded fashion website designed to present services and business information.
-      <br/><br/>
-      <a href="https://aytenakl.github.io/zahra-atelier-website/">View Live Website →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💄 Yaso Beauty Center</h3>
-      A beauty business website with a responsive interface and service presentation.
-      <br/><br/>
-      <a href="https://aytenakl.github.io/yaso-beauty-center/">View Live Website →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎪 Triple-A Events</h3>
-      A website created for an events business, focusing on its online presence.
-      <br/><br/>
-      <a href="https://aytenakl.github.io/Triple-A-Events-Website/">View Live Website →</a>
-    </td>
-  </tr>
-</table>
-
-### What I Bring to Client Projects
-
-- Requirements gathering and client communication
-- Responsive website development
-- Business-specific design and content presentation
-- WhatsApp integration and location links
-- Deployment and practical delivery
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Clients-7%20Served-123B72?style=for-the-badge" />
-  <a href="https://aytenakl.github.io/Due_Two/"><img src="https://img.shields.io/badge/Explore-Due%20Two-1677FF?style=for-the-badge" /></a>
-</p>
-
-## 💼 Experience & Professional Development
-
-| Role | Organization | Focus |
-|---|---|---|
-| Co-Founder & CEO / Software Developer | Due Two | Client projects, business development, software delivery |
-| AI Instructor | Provenra Academy | AI education and beginner-friendly course development |
-| Business Developer Intern | KF Agency | Business development and market-growth activities |
-| AI & Computer Vision Member | CrocoMarine | AI and computer vision collaboration |
-| Open-Source Contributor | Hardalion | ADAP protocol discussions and technical contributions |
-| Software QA Contributor | OmniLink | Software testing and issue reporting |
-
-## 🏆 Certifications & Programs
-
-- AI & Robotics Diploma — 60 hours, Excellent
-- Arduino Programming Course — 30 hours, Excellent
-- Huawei ICT Academy — Artificial Intelligence Fundamentals
-- Cisco — Introduction to Artificial Intelligence
-- CIB Summer Internship Program 2026
-- AI-Driven Ideation Camp 2026
-- KF Agency Internship Program
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=aytenakl&show_icons=true&hide_border=true&title_color=123B72&icon_color=1677FF&include_all_commits=true" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aytenakl&layout=compact&hide_border=true&title_color=123B72" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aytenakl&label=PROFILE%20VIEWS&color=123B72&style=for-the-badge" alt="Profile Views" />
-</p>
-
-<sub>Previously recorded milestone: 673 profile views. The live counter may differ.</sub>
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com
+      A branded fashion website designed to present the business
