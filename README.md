@@ -15,6 +15,12 @@
 <a href="https://github.com/aytenakl"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
+<p>
+<img src="https://komarev.com/ghpvc/?username=aytenakl&label=Profile%20Views&color=123B72&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<sub>Previous recorded milestone: 673 profile views</sub>
+
 </div>
 
 ---
@@ -29,10 +35,10 @@ Through Due Two, I've gained hands-on experience working with **7 clients**, und
 
 - 💼 **Entrepreneurship:** Co-Founder & CEO of Due Two
 - 🌐 **Client Work:** Worked with 7 clients on real-world digital solutions
-- 💻 **Software Development:** Responsive websites, web applications, debugging, and deployment
-- 🤖 **AI & Computer Vision:** OpenCV, MediaPipe, YOLOv8, and real-time vision applications
-- ⚙️ **Robotics & Embedded Systems:** Arduino, motor control, sensors, and hardware integration
-- 🌍 **Open Source:** Contributions and technical collaboration on external projects
+- 💻 **Software Development:** Responsive websites, debugging, and deployment
+- 🤖 **AI & Computer Vision:** OpenCV, MediaPipe, YOLOv8, and vision applications
+- ⚙️ **Robotics & Embedded Systems:** Arduino, motor control, and hardware integration
+- 🌍 **Open Source:** Technical contributions and collaboration on external projects
 - 🎓 **AI Education:** AI Instructor at Provenra Academy
 
 ## 💼 Client Work & Due Two
@@ -41,11 +47,11 @@ As Co-Founder & CEO of Due Two, I contribute to business decisions, client commu
 
 **Highlights of my client work:**
 
-- Developed websites for businesses across different industries, including healthcare, beauty, fashion, events, and creative services.
-- Built responsive interfaces designed around each client's needs and brand identity.
-- Integrated features such as WhatsApp appointment requests, Google Maps locations, service listings, and social media links.
-- Managed projects from gathering requirements and designing interfaces to implementation and deployment.
-- Helped businesses establish and improve their online presence through practical, accessible web solutions.
+- Developed websites for businesses across healthcare, beauty, fashion, events, and creative services.
+- Built responsive interfaces tailored to client requirements and brand identities.
+- Integrated features such as WhatsApp booking, Google Maps locations, service listings, and social media links.
+- Worked across project stages, from gathering requirements and designing interfaces to implementation and deployment.
+- Helped businesses establish and improve their online presence through practical web solutions.
 
 **Client experience: 7 clients served through real-world project work.**
 
@@ -75,4 +81,129 @@ I'm interested in opportunities that help me grow as a developer and contribute 
 ## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,js,arduino,git,github,vscode,
+<img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,js,arduino,git,github,vscode" alt="Technical skills" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Artificial_Intelligence-123B72?style=for-the-badge" alt="Artificial Intelligence" />
+<img src="https://img.shields.io/badge/Computer_Vision-1677FF?style=for-the-badge" alt="Computer Vision" />
+<img src="https://img.shields.io/badge/Robotics-2456A6?style=for-the-badge" alt="Robotics" />
+<img src="https://img.shields.io/badge/Embedded_Systems-123B72?style=for-the-badge" alt="Embedded Systems" />
+<img src="https://img.shields.io/badge/Web_Development-1677FF?style=for-the-badge" alt="Web Development" />
+<img src="https://img.shields.io/badge/Software_Engineering-2456A6?style=for-the-badge" alt="Software Engineering" />
+</p>
+
+## 🌟 Featured Projects
+
+### 🤖 Hand-Controlled Robotic Arm
+
+A computer vision and robotics project that uses real-time hand tracking to control a physical robotic arm. Hand gestures are detected using computer vision, while Arduino controls the servo motors.
+
+**Technologies:** Python · OpenCV · MediaPipe · Arduino · Servo Motors
+
+🔗 [View Repository](https://github.com/aytenakl/HandControlled-Robotic-Arm)
+
+---
+
+### 🚗 HandDrive — Gesture-Controlled Robotic Car
+
+A robotic car controlled through hand gestures detected by a webcam. The system translates gestures into movement commands for an Arduino-based motor controller.
+
+**Technologies:** Python · OpenCV · MediaPipe · Arduino · L298N
+
+🔗 [View Repository](https://github.com/aytenakl/HandDrive)
+
+---
+
+### 🦾 Automated Pick-and-Place Robotic Arm
+
+A robotics project focused on moving objects between positions using stepper motors and a servo-controlled gripper.
+
+**Technologies:** C++ · Arduino · TMC2209 · A4988 · Stepper Motors
+
+🔗 [View Repository](https://github.com/aytenakl/Automated-Pick-and-Place-Robotic-Arm)
+
+---
+
+### 👁️ Real-Time Object Detection with YOLOv8
+
+A computer vision project exploring object detection using YOLOv8 and image-processing tools.
+
+**Technologies:** Python · OpenCV · YOLOv8
+
+🔗 [View Repository](https://github.com/aytenakl/Real-Time-Object-Detection-using-YOLOv8)
+
+---
+
+### 🎥 Stereo Visual SLAM — KITTI Data Loader
+
+An academic computer vision project involving stereo image sequences and camera calibration data from the KITTI dataset. My contribution focused on implementing the data-loading component.
+
+**Technologies:** Python · Computer Vision · Stereo Vision · SLAM · KITTI
+
+🔗 [Explore My Repositories](https://github.com/aytenakl?tab=repositories)
+
+---
+
+### 🌐 Client Websites — Due Two
+
+A selection of websites developed for real businesses, featuring responsive interfaces and functionality tailored to client requirements.
+
+- 🩺 [Dr. Omar Clinic — Live Website](https://aytenakl.github.io/dr-omar-clinic-website1/)
+- ✂️ [Zahra Atelier — Live Website](https://aytenakl.github.io/zahra-atelier-website/)
+- 💄 [Yaso Beauty Center — Live Website](https://aytenakl.github.io/yaso-beauty-center/)
+- 🎪 [Triple-A Events — Live Website](https://aytenakl.github.io/Triple-A-Events-Website/)
+- 💙 [Due Two — Official Website](https://aytenakl.github.io/Due_Two/)
+
+These are selected examples of my client work, not a complete list of all projects.
+
+**Client experience: 7 clients served.**
+
+🔗 [Explore Due Two](https://aytenakl.github.io/Due_Two/)
+
+## 💼 Experience & Professional Development
+
+- **Co-Founder & CEO — Due Two:** Client communication, business development, project planning, and hands-on software development.
+- **AI Instructor — Provenra Academy:** Preparing beginner-friendly AI learning materials for the *AI Journey: From Zero to Practice* course.
+- **Business Developer Intern — KF Agency:** Participating in business development and market-growth activities.
+- **AI & Computer Vision — CrocoMarine:** Collaborative learning and work related to AI and computer vision.
+- **Open-Source Collaboration — Hardalion:** Contributed to ADAP protocol discussions, technical validation, and documentation improvements.
+- **Software QA — OmniLink:** Reported a Windows packaging issue in OmniSim that was subsequently fixed.
+
+## 🏆 Certifications & Programs
+
+- AI & Robotics Course — 60 hours, Excellent
+- Arduino Programming Course — 30 hours, Excellent
+- Huawei ICT Academy — Artificial Intelligence Fundamentals
+- Cisco — Introduction to Artificial Intelligence
+- CIB Summer Internship Program 2026
+- AI-Driven Ideation Camp 2026
+- KF Agency Internship Program
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aytenakl&show_icons=true&theme=default&title_color=123B72&icon_color=1677FF&hide_border=true" alt="GitHub Statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aytenakl&layout=compact&title_color=123B72&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aytenakl&theme=default&ring=1677FF&fire=123B72&currStreakLabel=123B72&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always open to discussing software development, AI applications, computer vision, robotics, and opportunities to build useful technology.
+
+- **Email:** [aytenakl912@gmail.com](mailto:aytenakl912@gmail.com)
+- **LinkedIn:** [Ayten Ehab Akl](https://www.linkedin.com/in/ayten-akl-3a1b58377/)
+- **GitHub:** [@aytenakl](https://github.com/aytenakl)
+- **Due Two:** [Official Website](https://aytenakl.github.io/Due_Two/)
+
+<div align="center">
+
+**Building practical solutions. Learning continuously. Creating real-world impact.** 💙
+
+</div>
