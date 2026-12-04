@@ -19,7 +19,7 @@
 <img src="https://komarev.com/ghpvc/?username=aytenakl&label=Profile%20Views&color=123B72&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<sub>Previous recorded milestone: 673 profile views</sub>
+
 
 </div>
 
